@@ -1,0 +1,22 @@
+# Arquivos e pastas do Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Datasets grandes
+Dados/mnist.npz
+
+# Arquivos de configuração de editores
+.vscode/
+.clangd
+
+# Arquivos de build e componentes do ESP-IDF
+Embarca_CNN/build/
+Embarca_CNN/managed_components/
+Embarca_CNN/sdkconfig
+Embarca_CNN/sdkconfig.old
+Embarca_CNN/sdkconfig.new
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db

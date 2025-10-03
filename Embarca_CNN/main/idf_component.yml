@@ -1,0 +1,6 @@
+## IDF Component Manager Manifest File
+dependencies:
+  # Versão do IDF necessária
+  idf: '>=4.1.0'
+  # Dependência da biblioteca TFLite-Micro
+  espressif/esp-tflite-micro: '*'
