@@ -9,8 +9,8 @@ Este projeto exemplifica o uso da Rede Neural Convolcional (CNN), treinada no [n
 
 
 #### Estrutura do Projeto
-**main.cpp**: Contém toda a lógica de inicialização e execução da inferência.
-**model.(cc/h)**: Define o modelo TFLite convertido para um array de bytes.
+**main.cpp**: Contém toda a lógica de inicialização e execução da inferência.         
+**model.(cc/h)**: Define o modelo TFLite convertido para um array de bytes.          
 **test_image.h**: Contém arrays com imagens de exemplo para teste.
 
 ```
@@ -28,16 +28,17 @@ Embarca_CNN/
 └── README.md
 ```
 
-Os arquivos [**dependencies.lock**](Embarca_CNN\dependencies.lock) e [**idf_component.yml**](Embarca_CNN\main\idf_component.yml) são criados automaticamente ao rodar em um **terminal do ESP-IDF** o comando:
+O arquivo  [**idf_component.yml**](Embarca_CNN\main\idf_component.yml) é criado automaticamente ao rodar em um **terminal do ESP-IDF** o comando:
 
 ```
 idf.py add-dependency "esp-tflite-micro"
 ```
 
-e o diretório [managed_components/](./Embarca_CNN/managed_components/) será automaticamente gerado durante o *build* do projeto.
+posteriormente, o arquivo [**dependencies.lock**](Embarca_CNN\dependencies.lock) e o diretório [managed_components/](./Embarca_CNN/managed_components/) serão gerados durante o *build* do projeto.
 
 #### Funcionamento
 O fluxo de execução do programa, contido em ```app_main```, segue os seguintes passos:
+> Como a função `app_main()` está definida dentro de um arquivo C++ (para utilizar a biblioteca TFLite Micro), é preciso declará-la como uma função C (`extern "C"`) para a rotina de inicialização da ESP-IDF funcionar.
 
 ##### 0. Inclusão das bibliotecas 
 O código inicia incluindo as bibliotecas necessárias para o seu funcionamento, que podem ser divididas em três grupos principais:
