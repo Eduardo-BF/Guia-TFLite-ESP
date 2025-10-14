@@ -50,7 +50,7 @@ O código inicia incluindo as bibliotecas necessárias para o seu funcionamento,
 
 ##### 1. Alocação de Memória (Tensor Arena):
 
-É reservado um bloco de memória estática de **85 KB** (```tensor_arena```).
+É reservado um bloco de memória estática de **85 KB** (```tensor_arena```), tamanho superior ao estimado no [notebook de exemplo](../Guia_Embarca_NN.ipynb).
 
 Este bloco serve como o espaço de trabalho para a rede neural, onde todos os tensores (entrada, intermediários e saída) serão armazenados durante a execução.
 

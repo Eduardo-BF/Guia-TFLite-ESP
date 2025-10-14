@@ -7,7 +7,7 @@ O projeto está dividido em duas partes principais: um **guia de alto nível** e
 ### Como o Projeto Está Organizado
 
 * **`Guia_Embarca_NN.ipynb`**
-    * Um notebook Jupyter que serve como um guia passo a passo para a **parte de alto nível** do projeto. Ele cobre:
+    * Um notebook que serve como um guia passo a passo para a **parte de alto nível** do projeto, cobrindo:
         * Criação e treinamento do modelo com Keras/TensorFlow.
         * Conversão do modelo para o formato TensorFlow Lite (`.tflite`).
         * Geração dos arquivos C++ (`model.h`, `model.cc`) para o projeto embarcado.
@@ -28,7 +28,7 @@ O projeto está dividido em duas partes principais: um **guia de alto nível** e
 
 2.  **Mova os arquivos gerados** para dentro da pasta `Embarca_CNN/main/` conforme as orientações.
 
-3.  **Abra a pasta `Embarca_CNN/`** e siga as instruções do `README.md` contido nela para compilar e rodar o projeto.
+3.  **Abra o diretório  `Embarca_CNN/`** e siga as instruções do `README.md` contido nela para compilar e rodar o projeto.
 
 ### Pré-requisitos
 
